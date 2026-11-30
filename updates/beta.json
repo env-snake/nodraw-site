@@ -1,8 +1,8 @@
 {
-  "build": 6,
-  "version": "0.1.0 beta 6",
-  "notes": "NoDraw 0.1.0 beta 6 hotfix for Windows x64\n\n- Fixed a crash when resetting an entity property with the × button while editing its value. Resetting Pitch Yaw Roll clears the rotation and can be undone.\n- **Split Polygon Brushes** divides complex Polygon extrusions into brushes with three- or four-edge outlines, preserving their exterior materials, UVs, volume and grouping.\n- **Tie Each Brush to Entity** creates one entity per selected world brush. Choose the class from the viewport context menu, including `func_detail_blocker`.\n\nInstalled beta 5 builds can update through Help → Check for updates.\n\n[NoDraw documentation](https://env-snake.github.io/nodraw-site/)",
-  "installer": "https://github.com/env-snake/nodraw-site/releases/download/v0.1.0-beta.6/NoDraw-Setup.exe",
-  "sha256": "facc18aeb0f818037e42e9778a7fe4835b24f11c956b2fb8a70dba411fc8e787",
-  "bytes": 15948390
+  "build": 7,
+  "version": "0.1.0 beta 7",
+  "notes": "## Редактирование геометрии\n- Живое текстурированное превью Bevel и Carve, локальное перемещение, выдавливание граней по нормали, новые ручки Mesh и Polygon в ортографических видах.\n- Перетаскивание материалов на браши и группы, шейдинг служебных текстур и предпросмотр масштабированной коллизии моделей.\n## Инстансы и сущности\n- Превью инстансов в карте, Entity Report для вложенных сущностей, подсветка отсутствующих целей и исправление путей вложенных VMF при Cordon.\n- Копирование свойств брашевых сущностей и сброс несовместимых ключей при смене класса.\n## Материалы и модели\n- Предпросмотр цветовых масок и прокси VMT, анимация текстур, редактирование альфа-канала и управление превью материалов.\n- Редактор моделей со статичными примитивами, ручной коллизией, уровнями детализации и инструментами правки сетки.",
+  "installer": "https://github.com/env-snake/nodraw-site/releases/download/v0.1.0-beta.7/NoDraw-Setup.exe",
+  "sha256": "e8581fe7441a6a876c6ffe893d7570ca13e2b81b5dc5082500f2596ca17356c3",
+  "bytes": 16517951
 }
